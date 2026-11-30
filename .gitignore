@@ -1,0 +1,25 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+
+# Editor and OS
+.DS_Store
+.vscode/
+# RAG data and uploaded documents
+backend/data/
+backend/storage/
+
+# Extracted document content
+backend/extraction_output.txt
