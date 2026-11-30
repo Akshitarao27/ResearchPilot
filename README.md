@@ -194,4 +194,4 @@ GitHub: [Akshitarao27](https://github.com/Akshitarao27)
 ---
 
 ⭐ If you find this project interesting, feel free to explore the repository!
-<img width="1470" height="834" alt="Screenshot 2026-11-30 at 9 20 19 PM" src="https://github.com/user-attachments/assets/c9cf1be0-787e-47bf-be78-6b7b73386ab6" />
+
